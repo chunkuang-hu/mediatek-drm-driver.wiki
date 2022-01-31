@@ -7,7 +7,4 @@ https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/arch/arm6
 For example of patch "arm64: dts: mt8183: Add kukui-jacuzzi-kappa board", it shows
 
 arm64: dts: mt8183: Add kukui-jacuzzi-kappa board
-
 Kappa is known as HP Chromebook 11a
-
-
